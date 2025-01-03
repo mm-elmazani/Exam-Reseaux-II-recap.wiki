@@ -280,7 +280,7 @@ S1-SW-01(config)# line console 0
 S1-SW-01(config-line)# password cisco
 S1-SW-01(config-line)# login
 S1-SW-01(config-line)# ex
-S1-SW-01(config)# ip access-list standart permit_it
+S1-SW-01(config)# ip access-list standard permit_it
 S1-SW-01(config-std-nacl)# permit 10.29.100.0 0.0.0.255
 S1-SW-01(config-std-nacl)# permit 172.29.100.0 0.0.0.255
 S1-SW-01(config-std-nacl)# ex
@@ -301,7 +301,7 @@ S1-SW-02(config)# line console 0
 S1-SW-02(config-line)# password cisco
 S1-SW-02(config-line)# login
 S1-SW-02(config-line)# ex
-S1-SW-02(config)# ip access-list standart permit_it
+S1-SW-02(config)# ip access-list standard permit_it
 S1-SW-02(config-std-nacl)# permit 10.29.100.0 0.0.0.255
 S1-SW-02(config-std-nacl)# permit 172.29.100.0 0.0.0.255
 S1-SW-02(config-std-nacl)# ex
@@ -323,7 +323,7 @@ DMZ-SW-01(config)# line console 0
 DMZ-SW-01(config-line)# password cisco
 DMZ-SW-01(config-line)# login
 DMZ-SW-01(config-line)# ex
-DMZ-SW-01(config)# ip access-list standart permit_it
+DMZ-SW-01(config)# ip access-list standard permit_it
 DMZ-SW-01(config-std-nacl)# permit 10.29.100.0 0.0.0.255
 DMZ-SW-01(config-std-nacl)# permit 172.29.100.0 0.0.0.255
 DMZ-SW-01(config-std-nacl)# ex
@@ -346,7 +346,7 @@ S1-RT-01(config)# line console 0
 S1-RT-01(config-line)# password cisco
 S1-RT-01(config-line)# login
 S1-RT-01(config-line)# ex
-S1-RT-01(config)# ip access-list standart permit_it
+S1-RT-01(config)# ip access-list standard permit_it
 S1-RT-01(config-std-nacl)# permit 10.29.100.0 0.0.0.255
 S1-RT-01(config-std-nacl)# permit 172.29.100.0 0.0.0.255
 S1-RT-01(config-std-nacl)# ex
@@ -368,7 +368,7 @@ S1-CSW-01(config)# line console 0
 S1-CSW-01(config-line)# password cisco
 S1-CSW-01(config-line)# login
 S1-CSW-01(config-line)# ex
-S1-CSW-01(config)# ip access-list standart permit_it
+S1-CSW-01(config)# ip access-list standard permit_it
 S1-CSW-01(config-std-nacl)# permit 10.29.100.0 0.0.0.255
 S1-CSW-01(config-std-nacl)# permit 172.29.100.0 0.0.0.255
 S1-CSW-01(config-std-nacl)# ex
