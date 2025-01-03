@@ -372,7 +372,7 @@ S1-CSW-01(config)# ip access-list standard permit_it
 S1-CSW-01(config-std-nacl)# permit 10.29.100.0 0.0.0.255
 S1-CSW-01(config-std-nacl)# permit 172.29.100.0 0.0.0.255
 S1-CSW-01(config-std-nacl)# ex
-S1-CSW-01(config)# line vty 0 4 // 0 à 4 sur les routeurs
+S1-CSW-01(config)# line vty 0 15 
 S1-CSW-01(config-line)# transport input ssh
 S1-CSW-01(config-line)# login local
 S1-CSW-01(config-line)# access-class permit_it in 
