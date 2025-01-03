@@ -43,7 +43,9 @@ si le switch n'est pas modele 2960 (voir à 7:30), il faut ajouter :
 
 
 ### Mettre no shut dans le routeurs. Dans vidéo de benja, il a no shut le int G0/1 du routeur pour enregistrer les config du mode trunk du switch DMZ-SW-01 (Voir à 9:00 ).
-
+commande importante à la fin de cette étape :
+apres avoir fait 'mode trunk' entre le **switch** et le **routeur**, il faut préciser les vlans en mode trunk avec la commande suivante :
+``` switchport trunk allowed vlan 1,90,100 ``` 
 
 ### config le switch l3 
 (il se config comme un routeur + mettre 'ip routing', pour activer l'inter vlan + 'ip helper-adress `ip de du serv dhcp` ', pour config le DHCP des machines de PROD-01 et IT-01 vue que celui-ci est dans un autre réseaux + 'no switchport') (VOIR à 10:36 ou screenshot).
