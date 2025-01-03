@@ -31,7 +31,8 @@ associer les vlan au int physique (avec switch mode access) et faire le trunk en
 exemple : 
 ```
 DEVICE(config)# int f0/1
-DEVICE(config-if)# switchport mode access vlan 90
+DEVICE(config-if)# switchport mode access 
+DEVICE(config-if)# switchport access vlan 90
 DEVICE(config-if)# ex
 ///////////// trunk part. /////////////
 DEVICE(config)# int g0/1
