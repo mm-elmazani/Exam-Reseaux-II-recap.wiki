@@ -79,7 +79,7 @@ S1-CSW-01(config-if)# ex
 
 S1-CSW-01(config)# int g1/0/24 //connexion avec le routeur
 S1-CSW-01(config-if)# no switchport
-S1-CSW-01(config-if)# ip add 10.29.0.253 255.255.255.240 //.240 pour le masque car '/29'
+S1-CSW-01(config-if)# ip add 10.29.0.253 255.255.255.248 //.248 pour le masque car '/29'
 S1-CSW-01(config-if)# no shut
 S1-CSW-01(config-if)# ex
 
