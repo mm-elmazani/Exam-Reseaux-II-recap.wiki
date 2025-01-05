@@ -256,7 +256,7 @@ dans switch 2
 
 ```
 S1-SW-02(config)# int vlan 100 
-S1-SW-02(config-if)# ip add 10.29.100.241 255.255.255.0
+S1-SW-02(config-if)# ip add 10.29.100.242 255.255.255.0
 S1-SW-02(config-if)# no shut
 S1-SW-02(config-if)# ex
 S1-SW-02(config)# ip default gateway 10.29.100.254
