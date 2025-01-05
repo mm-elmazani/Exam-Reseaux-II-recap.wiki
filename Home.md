@@ -141,7 +141,7 @@ S1-RT-01(config)# ip route 0.0.0.0 0.0.0.0 200.0.0.254
 ### config Switch L3 le OSPF
 
 ```
-S1-CSW-01(config)# routet OSPF 1
+S1-CSW-01(config)# router OSPF 1
 S1-CSW-01(config-router)# network 10.29.0.248 0.0.0.7 area 0
 S1-CSW-01(config-router)# network 10.29.10.0 0.0.0.255 area 0
 S1-CSW-01(config-router)# network 10.29.100.0 0.0.0.255 area 0
