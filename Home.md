@@ -123,7 +123,7 @@ S1-RT-01(config-subif)# ex
 S1-RT-01(config)# router ospf 1
 S1-RT-01(config-router)# network 10.29.0.248 0.0.0.7 area 0
 S1-RT-01(config-router)# network 172.29.90.0 0.0.0.255 area 0
-S1-RT-01(config-router)# network 172.100.90.0 0.0.0.255 area 0
+S1-RT-01(config-router)# network 172.29.100.0 0.0.0.255 area 0
 S1-RT-01(config-router)# passive-interface g0/1.1
 S1-RT-01(config-router)# passive-interface g0/1.90
 S1-RT-01(config-router)# passive-interface g0/1.100
