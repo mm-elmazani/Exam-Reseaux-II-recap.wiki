@@ -198,7 +198,7 @@ Mettre en 'ON' etc.
     - DNS
         - DNS Service : **ON**
         - Resource Records : Name : **www.formation.lab** Type : **A Record** 
-        - Adress : 172.29.90.10
+        - Adress : 200.0.0.100
         - **Add**
         
 
